@@ -2,4 +2,4 @@
 
 ## Building TWRP
 
-The entire TWRP building process is documented. You can find it [here](<Building TWRP/Steps.md>).
+The entire TWRP building process is documented. You can find it [here](<Building TWRP.md>).
