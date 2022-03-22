@@ -5,4 +5,4 @@
 ## Building TWRP
 
 The entire TWRP building process is documented.
-You can find it [here](https://github.com/J110H-Android/android_device_samsung_j1pop3g/wiki/Building-TWRP).
+You can find it [here](https://github.com/J110H-Android/twrp_device_samsung_j1pop3g/wiki/Building-TWRP).
